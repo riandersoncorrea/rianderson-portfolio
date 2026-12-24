@@ -1,7 +1,7 @@
 {
   "redirects": [
     { "source": "/sobre", "destination": "/home", "permanent": true },
-    { "source": "/sobre/:path*", "destination": "/home", "permanent": true }
+    { "source": "/sobre/(.*)", "destination": "/home", "permanent": true }
   ],
   "rewrites": [
     { "source": "/", "destination": "/home/index.html" },
